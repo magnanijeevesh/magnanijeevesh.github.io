@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jeevesh Magnani | Optical Instrumentation &amp; Metrology</title>
+  <meta name="description" content="Jeevesh Magnani: optical instrumentation and metrology engineer. Builds, aligns, and characterizes laser-based measurement systems and correlates measurements with optical and thermal models.">
+  <meta property="og:title" content="Jeevesh Magnani | Optical Instrumentation &amp; Metrology">
+  <meta property="og:description" content="Laser-based measurement systems: design, build, alignment, automation, and experiment-to-model correlation.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231F3A5F'/%3E%3Ctext x='16' y='21.5' font-family='Arial' font-weight='700' font-size='14' fill='white' text-anchor='middle'%3EJM%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <nav class="wrap nav" aria-label="Main">
+    <a class="brand" href="#top">Jeevesh Magnani</a>
+    <ul>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#honors">Honors</a></li>
+      <li><a href="#teaching">Teaching</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a class="btn-sm" href="cv/Jeevesh_Magnani_CV.pdf">CV (PDF)</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- ================= INTRO ================= -->
+  <section class="hero wrap">
+    <div class="hero-text">
+      <p class="eyebrow">Optical Instrumentation &amp; Metrology</p>
+      <h1>I build laser-based measurement systems and make their numbers trustworthy.</h1>
+      <p class="lede">
+        I design, build, align, and characterize free-space optical instruments; automate acquisition and
+        analysis in MATLAB and Python; and correlate measurements with optical (Lorenz–Mie, FDTD, ray tracing)
+        and thermal (finite-volume) models to find out what a signal actually means.
+      </p>
+      <p class="meta">
+        Ph.D. candidate, Indiana University, research in optical instrumentation &amp; metrology (Chemistry, GPA 3.87/4.0)<br>
+        M.Sc. Physics, IIT Bombay &nbsp;·&nbsp; B.Sc. Physics, University of Mumbai
+      </p>
+      <p class="actions">
+        <a class="btn" href="cv/Jeevesh_Magnani_CV.pdf">Download CV (PDF)</a>
+        <a class="btn btn-ghost" href="mailto:jeemagn@iu.edu">Email</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/jeevesh-magnani" rel="noopener">LinkedIn</a>
+        <!-- GITHUB: add once the beam-profiler repo is public, e.g.
+        <a class="btn btn-ghost" href="https://github.com/magnanijeevesh" rel="noopener">GitHub</a> -->
+      </p>
+    </div>
+    <!-- HEADSHOT PLACEHOLDER: replace this div with
+         <img class="headshot" src="assets/img/headshot.jpg" alt="Jeevesh Magnani" width="220" height="220">
+         (square image, ~440×440 px, compressed JPG/WebP) -->
+    <div class="headshot headshot-ph" aria-hidden="true">JM</div>
+  </section>
+
+  <!-- ================= RESEARCH ================= -->
+  <section id="research" class="band">
+    <div class="wrap">
+      <h2>Research</h2>
+      <p class="section-intro">
+        Graduate research with Prof. Bogdan Dragnea, Indiana University (2022–present): single-particle
+        photothermal microscopy and interfacial heat transfer.
+      </p>
+
+      <div class="grid-2">
+        <article class="card">
+          <h3>Photothermal microscopy</h3>
+          <ul>
+            <li>Dual-beam CW (532/785&nbsp;nm) photothermal pump–probe microscope that detects single gold nanoparticles of 5–27&nbsp;nm radius.</li>
+            <li>Measured four gold-nanoparticle size populations (200–400 particles each) at glycerol–glass and glycerol–PDMS interfaces.</li>
+            <li>Distribution-level analysis that combines TEM size distributions, Mie calculations, and single-particle measurements to separate absorption variability from interface-dependent thermal response.</li>
+            <li><strong>Current work:</strong> extending the instrument to photothermal absorption spectroscopy with a broadband laser pump, with the new beam path planned in a ray-tracing tool I built.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Instrument build</h3>
+          <ul>
+            <li>Laid out lens-based free-space optics and co-aligned pump and probe beams using kinematic mounts, cage systems, objectives, and translation, flexure, piezo, and stepper stages, and tracked alignment drift to keep performance stable.</li>
+            <li>Integrated EO/AO modulation and choppers, photodiode detection, 10&nbsp;kHz lock-in demodulation, fiber-coupled lasers and detectors, and closed-loop piezo raster scanning under MATLAB control.</li>
+            <li>Worked with the machine shop on custom opto-mechanical mounts and with the electronics shop on detector debugging; specified and sourced components with vendors.</li>
+            <li>Ran design reviews for instrument changes; wrote test plans, acceptance/qualification tests, error budgets, alignment procedures, and SOPs.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Modeling &amp; analysis</h3>
+          <ul>
+            <li>Custom transient finite-volume heat-transfer model in MATLAB, plus frequency-domain thermal simulations with AFM-constrained contact geometries to study how compliant interfaces change photothermal amplitude and phase.</li>
+            <li>Optical modeling with Lorenz–Mie theory and FDTD.</li>
+            <li>Analysis pipeline that extracts per-particle signals by 2D fitting, estimates population modes with asymmetric-Gaussian fits, and flags up to 7.6% of events as multi-particle artifacts using a statistical threshold with 95% bootstrap confidence intervals.</li>
+            <li>Automated Python and MATLAB workflows for image processing, signal extraction, model fitting, and visualization.</li>
+          </ul>
+        </article>
+
+        <article class="card card-accent">
+          <h3>Root-cause analysis</h3>
+          <dl class="case">
+            <dt>Problem</dt>
+            <dd>A 2.5–5.8× substrate-dependent change in photothermal signal.</dd>
+            <dt>Approach</dt>
+            <dd>I led the investigation and correlated the measurements with Mie and thermal models and with AFM characterization of particle–substrate contact.</dd>
+            <dt>Result</dt>
+            <dd>Isolated the substrate thermo-optic response as the cause and ruled out contact geometry (&lt;5% effect).</dd>
+          </dl>
+          <p class="small">I also debug faults across optical, electrical, and software subsystems from error messages and logs.</p>
+        </article>
+      </div>
+
+      <details class="earlier">
+        <summary>Earlier research</summary>
+        <ul>
+          <li><strong>Active matter &amp; collective dynamics</strong>, M.Sc. research with Prof. Nitin Kumar, IIT Bombay (2021–2022). Built an experimental platform that continuously tunes particle dynamics from run-and-tumble to active Brownian motion; quantified boundary-curvature effects and collective order in flocking data.</li>
+          <li><strong>Monte Carlo simulation of the 2D Ising model</strong>, summer research with Prof. Sudipto Kanungo, IIT Goa (2019). Metropolis simulations of energy, magnetization, susceptibility, and finite-size behavior near the critical temperature.</li>
+        </ul>
+      </details>
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+  <section id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <div class="grid-2">
+        <article class="card project">
+          <!-- MEDIA PLACEHOLDER: replace with e.g.
+               <img src="assets/img/raytracer.gif" alt="Optical bench simulator tracing rays through a beam splitter and lenses" loading="lazy" width="1200" height="675">
+               (16:9, keep GIFs under ~3 MB, or use an MP4 <video autoplay muted loop playsinline>) -->
+          <div class="media-ph" role="img" aria-label="Screenshot placeholder">
+            <span>Screenshot / GIF coming soon</span>
+          </div>
+          <div class="project-body">
+            <h3>Optical Bench Layout &amp; Ray-Tracing Simulator</h3>
+            <p class="tags">Python · PyQt6 · Matplotlib · 2026</p>
+            <p>Desktop application for designing free-space optical setups. It offers drag-and-drop layout, non-sequential ray tracing, live visualization, import of vendor Zemax (.zmx) lens files, and Jones-calculus polarization tracking through beam splitters and waveplates.</p>
+            <p>Currently used to plan the broadband-pump photothermal spectroscopy setup.</p>
+            <!-- REPO LINK: <p><a href="https://github.com/magnanijeevesh/REPO" rel="noopener">Source on GitHub →</a></p> -->
+          </div>
+        </article>
+
+        <article class="card project">
+          <!-- MEDIA PLACEHOLDER: replace with e.g.
+               <img src="assets/img/beam-profiler.png" alt="Knife-edge beam profiler showing an error-function fit to a power-vs-position scan" loading="lazy" width="1200" height="675"> -->
+          <div class="media-ph" role="img" aria-label="Screenshot placeholder">
+            <span>Screenshot / GIF coming soon</span>
+          </div>
+          <div class="project-body">
+            <h3>Knife-Edge Beam Profiler</h3>
+            <p class="tags">Python · PySide6 · SciPy · Git · 2026</p>
+            <p>A MATLAB algorithm ported into a GUI tool that fits an error function to knife-edge power-vs-position scans to measure laser beam radius. It reads CSV files or manual input.</p>
+            <p>Packaged as a standalone Windows executable for lab users. Open-source release planned.</p>
+            <!-- REPO LINK: <p><a href="https://github.com/magnanijeevesh/REPO" rel="noopener">Source on GitHub →</a></p> -->
+          </div>
+        </article>
+      </div>
+
+      <h3 class="sub">Technical skills</h3>
+      <dl class="skills">
+        <dt>Optical systems</dt>
+        <dd>Photothermal pump–probe, confocal, brightfield, and darkfield microscopy; free-space layout, build, and alignment; beam steering and focusing; paraxial/ABCD and focused-spot calculations; beam co-alignment and drift tracking; fiber coupling; Gaussian beam characterization (knife-edge); polarization optics (Jones calculus)</dd>
+        <dt>Lasers &amp; detection</dt>
+        <dd>CW lasers (532/785&nbsp;nm); EOM/AOM/chopper modulation; photodiode and lock-in detection; laser safety (IU EHS training)</dd>
+        <dt>Electronics &amp; DAQ</dt>
+        <dd>FPGA-based data acquisition; photodetector signal acquisition; analog electronics; signal synchronization and modulation; LTspice</dd>
+        <dt>Opto-mechanics</dt>
+        <dd>Kinematic mounts, cage systems; translation, flexure, piezo, and stepper stages; closed-loop piezo positioning; Autodesk Inventor</dd>
+        <dt>Modeling</dt>
+        <dd>Lorenz–Mie theory; FDTD; non-sequential ray tracing; finite-volume and frequency-domain thermal modeling; Monte Carlo; Zemax OpticStudio (learning)</dd>
+        <dt>Data &amp; statistics</dt>
+        <dd>Signal and image processing; 2D and nonlinear fitting; bootstrap confidence intervals; error budgets; Design of Experiments</dd>
+        <dt>Programming</dt>
+        <dd>MATLAB, Python (NumPy, SciPy, Matplotlib, PyQt6, PySide6), LabVIEW (familiar), C++ (familiar); instrument control; GUI development; Git</dd>
+        <dt>Characterization</dt>
+        <dd>SEM, UV–Vis, FLIM, TIRF, phase-contrast microscopy; familiar with TEM, AFM, profilometry; thin-film deposition (sputter, spin, dip coating)</dd>
+        <dt>Engineering practice</dt>
+        <dd>Test plans; acceptance/qualification testing; design reviews; root-cause and failure analysis; technical reports and SOPs; vendor coordination</dd>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ================= PUBLICATIONS ================= -->
+  <section id="publications" class="band">
+    <div class="wrap">
+      <h2>Publications &amp; Presentations</h2>
+      <h3 class="sub">Publications</h3>
+      <ul class="refs">
+        <li><strong>J. Magnani</strong>, I. Tsvetkova, B. Dragnea. <em>Substrate Interface Considerations in Photothermal Microscopy of Thermoplasmonic Nanoparticles.</em> Manuscript in preparation.</li>
+      </ul>
+      <h3 class="sub">Presentations</h3>
+      <ul class="refs">
+        <li><strong>J. Magnani</strong>, I. Tsvetkova, B. Dragnea. “Comparing Measured and Computed Photothermal Signal Distributions from Spherical AuNPs Unveils Different Domains of Agreement.” <span class="pill">Oral &amp; poster</span> 23rd International Conference on Photoacoustic and Photothermal Phenomena (ICPPP23), Bonito, Brazil, 2026.</li>
+        <li><strong>J. Magnani</strong>, I. Tsvetkova, B. Dragnea. “Comparing Measured and Expected Photothermal Signal Distributions from Spherical AuNPs Reveals Distinct Domains of Agreement.” <span class="pill">Poster</span> Turkey Run Analytical Chemistry Conference, 2025.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= HONORS ================= -->
+  <section id="honors">
+    <div class="wrap">
+      <h2>Honors</h2>
+      <ul class="timeline">
+        <li><span class="when">2026</span><div><strong>Slagle Fellowship</strong>, Department of Chemistry, Indiana University<br><span class="small">One-semester fellowship recognizing research accomplishments, academic excellence, and departmental contributions.</span></div></li>
+        <li><span class="when">2026</span><div><strong>IPPA Travel Award</strong>, International Photoacoustic and Photothermal Association<br><span class="small">International travel support to present at ICPPP23, Bonito, Brazil.</span></div></li>
+        <li><span class="when">2026</span><div><strong>Paget Travel Grant and Grant-in-Aid of Travel Award</strong>, Indiana University<br><span class="small">Competitive support for conference travel and presentation of graduate research.</span></div></li>
+        <li><span class="when">2025</span><div><strong>Felix Haurowitz Award</strong>, Department of Chemistry, Indiana University<br><span class="small">For outstanding graduate performance through Ph.D. candidacy.</span></div></li>
+        <li><span class="when">2024–25</span><div><strong>John R. and Wendy L. Kindig Fellowship</strong>, College of Arts and Sciences, Indiana University<br><span class="small">Competitive fellowship recognizing outstanding progress toward the Ph.D. and supporting dissertation-stage research.</span></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= TEACHING ================= -->
+  <section id="teaching" class="band">
+    <div class="wrap">
+      <h2>Teaching</h2>
+      <p><strong>Associate Instructor, Chemistry</strong>, Indiana University, 2023–2026</p>
+      <ul>
+        <li>Instructed and mentored undergraduates in physical chemistry lecture and laboratory courses spanning spectroscopy, thermodynamics, kinetics, transport phenomena, and quantitative measurement.</li>
+        <li>Guided students in experimental design, scientific instrumentation, electronics, data acquisition, computational analysis, lab troubleshooting, and technical report writing.</li>
+      </ul>
+      <ul class="courses">
+        <li><span>CHEM-C 362</span> Physical Chemistry of Molecules</li>
+        <li><span>CHEM-P 364</span> Basic Measurements in Physical Chemistry</li>
+        <li><span>CHEM-P 464</span> Advanced Measurements in Physical Chemistry</li>
+        <li><span>CHEM-C 117</span> Principles of Chemistry and Biochemistry I</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section id="contact">
+    <div class="wrap contact">
+      <h2>Contact</h2>
+      <p>I'm interested in optical metrology, inspection, and instrumentation roles, and in research collaborations.</p>
+      <ul class="contact-list">
+        <li><span>Email</span><a href="mailto:jeemagn@iu.edu">jeemagn@iu.edu</a></li>
+        <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/jeevesh-magnani" rel="noopener">linkedin.com/in/jeevesh-magnani</a></li>
+        <li><span>CV</span><a href="cv/Jeevesh_Magnani_CV.pdf">Jeevesh_Magnani_CV.pdf</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">© 2026 Jeevesh Magnani</div>
+</footer>
+
+</body>
+</html>

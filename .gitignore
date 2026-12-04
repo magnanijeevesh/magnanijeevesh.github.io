@@ -1,0 +1,6 @@
+# Private CV source (contains street address) and LaTeX build files
+*.tex
+*.aux
+*.log
+*.out
+*.synctex.gz
